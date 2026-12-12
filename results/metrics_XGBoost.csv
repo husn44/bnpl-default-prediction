@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,roc_auc
+XGBoost,0.7417,0.424,0.7541,0.5428,0.7936
